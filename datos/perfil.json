@@ -1,0 +1,10 @@
+{
+  "capital_inicial": 300,
+  "aportacion_mensual": 100,
+  "comision": 1,
+  "plazo": "más de 5 años",
+  "caida_maxima_pct": 25,
+  "perfil": "conservador",
+  "resumen": {"dias": "lunes a viernes", "hora": "09:00", "zona": "Europe/Madrid"},
+  "version_reglas": "1.3"
+}

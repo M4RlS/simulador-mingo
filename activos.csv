@@ -1,0 +1,20 @@
+ticker,producto,descripcion,nombre,impuesto_compra
+VWCE.DE,ETF,Acciones de todo el mundo,Vanguard FTSE All-World (Acc),
+EUNL.DE,ETF,Acciones de países desarrollados,iShares Core MSCI World (Acc),
+VAGF.DE,ETF,Bonos de todo el mundo cubiertos a euros,Vanguard Global Aggregate Bond EUR Hedged (Acc),
+VGEA.DE,ETF,Deuda pública de la zona euro,Vanguard EUR Eurozone Government Bond (Acc),
+XEON.DE,ETF,Monetario en euros (muy estable),Xtrackers EUR Overnight Rate Swap 1C,
+IE00B03HD191,Fondo indexado,Acciones de países desarrollados,Vanguard Global Stock Index Fund EUR Acc,
+VWRA.L,ETF,Acciones de todo el mundo (cotiza en dólares),Vanguard FTSE All-World (Acc) USD,
+SAN.MC,Acción,Banco (España),Banco Santander,0.002
+BBVA.MC,Acción,Banco (España),BBVA,0.002
+IBE.MC,Acción,Electricidad (España),Iberdrola,0.002
+ITX.MC,Acción,Ropa (España),Inditex,0.002
+TEF.MC,Acción,Telecomunicaciones (España),Telefónica,0.002
+ASML.AS,Acción,Máquinas para fabricar chips (Países Bajos),ASML,
+AAPL,Acción,Tecnología (EE. UU.),Apple,
+MSFT,Acción,Tecnología (EE. UU.),Microsoft,
+GOOGL,Acción,Internet (EE. UU.),Alphabet (Google),
+AMZN,Acción,Comercio e internet (EE. UU.),Amazon,
+KO,Acción,Bebidas (EE. UU.),Coca-Cola,
+JNJ,Acción,Salud (EE. UU.),Johnson & Johnson,

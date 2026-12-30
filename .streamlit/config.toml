@@ -1,0 +1,19 @@
+[server]
+# Solo se puede abrir desde este ordenador.
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+# No enviar estadísticas de uso a terceros.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#00e5c0"
+backgroundColor = "#0b0a1f"
+secondaryBackgroundColor = "#15132f"
+textColor = "#f3f2ff"
+baseRadius = "12px"
